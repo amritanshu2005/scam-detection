@@ -39,6 +39,8 @@ from agent.agent import generate_reply
 from extractor.intelligence import extract
 from callback.guvi import send_callback
 
+import utils.transport
+import utils.session
 # ==========================================
 # INLINED FRONTEND (CSS & JS)
 # This ensures it works on Vercel Serverless
